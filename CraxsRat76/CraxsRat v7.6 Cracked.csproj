@@ -1,0 +1,113 @@
+<Project Sdk="Microsoft.NET.Sdk.WindowsDesktop">
+  <PropertyGroup>
+    <AssemblyName>CraxsRat</AssemblyName>
+    <GenerateAssemblyInfo>False</GenerateAssemblyInfo>
+    <OutputType>WinExe</OutputType>
+    <StartupObject>Craxs_Rat.My.MyApplication</StartupObject>
+    <UseWindowsForms>True</UseWindowsForms>
+    <TargetFramework>net48</TargetFramework>
+    <GenerateResourceUsePreserializedResources>true</GenerateResourceUsePreserializedResources>
+  </PropertyGroup>
+  <PropertyGroup>
+    <LangVersion>12.0</LangVersion>
+    <AllowUnsafeBlocks>True</AllowUnsafeBlocks>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ApplicationIcon>app.ico</ApplicationIcon>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <RootNamespace />
+  </PropertyGroup>
+  <ItemGroup>
+    <None Remove="ILRepack.List" />
+    <EmbeddedResource Include="ILRepack.List" LogicalName="ILRepack.List" />
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="System.Resources.Extensions" Version="8.0.0" />
+  </ItemGroup>
+  <ItemGroup>
+    <Reference Include="Microsoft.VisualBasic" />
+    <Reference Include="DrakeUI.Framework">
+      <HintPath>libs/DrakeUI.Framework.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Xml" />
+    <Reference Include="LiveCharts.WinForms">
+      <HintPath>libs/LiveCharts.WinForms.dll</HintPath>
+    </Reference>
+    <Reference Include="LiveCharts">
+      <HintPath>libs/LiveCharts.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Data" />
+    <Reference Include="GeoIPCitys">
+      <HintPath>libs/GeoIPCitys.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Core" />
+    <Reference Include="System.Management" />
+    <Reference Include="Newtonsoft.Json">
+      <HintPath>libs/Newtonsoft.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Web" />
+    <Reference Include="System.IO.Compression.FileSystem" />
+    <Reference Include="LiveCharts.Wpf">
+      <HintPath>libs/LiveCharts.Wpf.dll</HintPath>
+    </Reference>
+    <Reference Include="PresentationCore" />
+    <Reference Include="0Harmony">
+      <HintPath>libs/0Harmony.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Runtime.Serialization" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Compile Remove="HarmonyLib/**/*.cs" />
+    <Compile Remove="Mono/**/*.cs" />
+    <Compile Remove="Mono.Cecil.Cil/**/*.cs" />
+    <Compile Remove="Mono.Cecil.Mdb/**/*.cs" />
+    <Compile Remove="Mono.Cecil.Metadata/**/*.cs" />
+    <Compile Remove="Mono.Cecil.Pdb/**/*.cs" />
+    <Compile Remove="Mono.Cecil.PE/**/*.cs" />
+    <Compile Remove="Mono.Cecil.Rocks/**/*.cs" />
+    <Compile Remove="Mono.Collections.Generic/**/*.cs" />
+    <Compile Remove="Mono.CompilerServices.SymbolWriter/**/*.cs" />
+    <Compile Remove="MonoMod/**/*.cs" />
+    <Compile Remove="MonoMod.RuntimeDetour/**/*.cs" />
+    <Compile Remove="MonoMod.RuntimeDetour.Platforms/**/*.cs" />
+    <Compile Remove="MonoMod.Utils/**/*.cs" />
+    <Compile Remove="MonoMod.Utils.Cil/**/*.cs" />
+    <Compile Remove="Microsoft.Cci.Pdb/**/*.cs" />
+    <Compile Remove="In4Loader/**/*.cs" />
+    <Compile Remove="KeyAuth/**/*.cs" />
+    <Compile Remove="KeyAuthGUI/**/*.cs" />
+    <Compile Remove="dummy/**/*.cs" />
+    <Compile Remove="dummy_ptr/**/*.cs" />
+    <Compile Remove="tools/**/*.cs" />
+    <Compile Remove="Properties/**/*.cs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Reference Include="0Harmony">
+      <HintPath>libs/0Harmony.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="NetShieldPayload/Runtime64.dll" LogicalName="Runtime64.dll" Condition="Exists('NetShieldPayload/Runtime64.dll')" />
+    <EmbeddedResource Include="NetShieldPayload/vmtable.bin" LogicalName="vmtable.bin" />
+    <EmbeddedResource Include="NetShieldPayload/vmkey.bin" LogicalName="vmkey.bin" />
+    <EmbeddedResource Include="NetShieldPayload/vmmap.bin" LogicalName="vmmap.bin" />
+    <EmbeddedResource Include="NetShieldPayload/vmmembers.bin" LogicalName="vmmembers.bin" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Compile Remove="Mono/**/*.cs" />
+    <Compile Remove="Mono.Cecil/**/*.cs" />
+    <Compile Remove="Mono.Cecil.Cil/**/*.cs" />
+    <Compile Remove="Mono.Cecil.Mdb/**/*.cs" />
+    <Compile Remove="Mono.Cecil.Metadata/**/*.cs" />
+    <Compile Remove="Mono.Cecil.Pdb/**/*.cs" />
+    <Compile Remove="Mono.Cecil.PE/**/*.cs" />
+    <Compile Remove="Mono.Cecil.Rocks/**/*.cs" />
+    <Compile Remove="Mono.Collections.Generic/**/*.cs" />
+    <Compile Remove="Mono.CompilerServices.SymbolWriter/**/*.cs" />
+    <Compile Remove="Mono.Security.Cryptography/**/*.cs" />
+    <Compile Remove="Microsoft.Cci.Pdb/**/*.cs" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,25 @@
+using System;
+using System.Runtime.CompilerServices;
+
+internal class _4631000E : _661D0257
+{
+	[SpecialName]
+	public byte _73040C5C()
+	{
+		return _2A45355C._4256135E._532E0B78()._44365A08()._3041643C;
+	}
+
+	public void _4C162417(_213A146D _2033602A, out _44070305 _22244079)
+	{
+		uint _3F3F4F0F = _2033602A._53122A3C[_2033602A._2D12373E._44365A08()._4C775433]._334C2A32();
+		_2E2B684F _2E2B684F2 = _2033602A._36623427._64327137(_3F3F4F0F);
+		if (_2E2B684F2._0F09725F() is _5F794721)
+		{
+			_2E2B684F _122A0A = ((_5F794721)_2E2B684F2._0F09725F())._103A2E4F(_2033602A, (_74497963)4);
+			_2033602A._36623427._3B33233E(_3F3F4F0F, _122A0A);
+			_22244079 = (_44070305)0;
+			return;
+		}
+		throw new ExecutionEngineException();
+	}
+}

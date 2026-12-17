@@ -1,0 +1,38 @@
+using System;
+using System.Runtime.CompilerServices;
+
+internal class _49552F18 : _661D0257
+{
+	[SpecialName]
+	public byte _73040C5C()
+	{
+		return _2A45355C._4256135E._532E0B78()._44365A08()._034E624B;
+	}
+
+	public unsafe void _4C162417(_213A146D _2033602A, out _44070305 _22244079)
+	{
+		uint _3F3F4F0F = _2033602A._53122A3C[_2033602A._2D12373E._44365A08()._4C775433]._334C2A32();
+		_2E2B684F _2E2B684F2 = _2033602A._36623427._64327137(_3F3F4F0F);
+		_2E2B684F _122A0A;
+		if (_2E2B684F2._0F09725F() is _5F794721)
+		{
+			_122A0A = ((_5F794721)_2E2B684F2._0F09725F())._103A2E4F(_2033602A, (IntPtr.Size == 8) ? ((_74497963)3) : ((_74497963)2));
+		}
+		else if (IntPtr.Size == 8)
+		{
+			ulong* ptr = (ulong*)_2E2B684F2._1F675637();
+			_2E2B684F _2E2B684F3 = default(_2E2B684F);
+			_2E2B684F3._0A1B6275(*ptr);
+			_122A0A = _2E2B684F3;
+		}
+		else
+		{
+			uint* ptr2 = (uint*)_2E2B684F2._1F675637();
+			_2E2B684F _2E2B684F3 = default(_2E2B684F);
+			_2E2B684F3._6021120D(*ptr2);
+			_122A0A = _2E2B684F3;
+		}
+		_2033602A._36623427._3B33233E(_3F3F4F0F, _122A0A);
+		_22244079 = (_44070305)0;
+	}
+}
